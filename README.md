@@ -24,7 +24,7 @@ Students rarely get stuck because a topic is "hard". They get stuck because they
 4. **Verify** every answer with a short program that finds all solutions by brute force.
 5. **Output** a teacher version and a student version from the same data.
 
-More detail: [how it works](docs/teaching-method.md) · [how questions are stored](docs/question-format.md)
+More detail: [how it works](docs/teaching-method.md) · [how questions are stored](docs/question-format.md) · [run it yourself](docs/run-it-yourself.md)
 
 ## Examples
 
@@ -41,9 +41,12 @@ Each walkthrough shows the input, the question types found, which questions are 
 
 ## Use it yourself
 
-- **Print the handouts.** Every example has a teacher and a student PDF, free to use in lessons.
-- **Apply the method by hand.** Start from your own student's question and fill in the [lesson template](templates/topic-template.md). It walks you from the input to the question types to the practice questions.
-- **Send an input.** Open an issue with a question your student found hard (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+The full workflow is open: the instructions and the PDF builder that made every example here.
+
+- **Generate your own handouts.** Upload the skill to Claude, or use the instructions with any AI assistant plus the PDF builder. Start here: [run it yourself](docs/run-it-yourself.md).
+- **Print the examples.** Every example has a teacher and a student PDF, free to use in lessons.
+- **Apply the method by hand.** Fill in the [lesson template](templates/topic-template.md), from your input to the question types to the practice questions.
+- **Tell me how it went.** Open an issue with your input and what came out (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## About
 
@@ -53,4 +56,4 @@ The inputs in the examples were recreated for this repository: no real textbook 
 
 ## Licence
 
-Content is shared under [CC BY 4.0](LICENSE.md): you can use and adapt it, including for teaching, as long as you credit this project.
+Content (examples, handouts, documentation) is shared under CC BY 4.0, and the skill and PDF builder under the MIT licence. See [LICENSE.md](LICENSE.md). In short: you can use and adapt everything, including for teaching, as long as you credit this project.
