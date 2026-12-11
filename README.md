@@ -1,54 +1,55 @@
-# Maths Question Types
+# From any maths question to a full lesson
 
-**Maths topics broken into question types, with the one method that unlocks each type, for 11+ to GCSE.**
+**Start from any input (a textbook page, a question a student got wrong, an exam question, or just a topic name) and get the same kind of lesson every time: the question types behind it, graded practice of the same type, and solutions with every answer checked by code.**
 
-Students rarely get stuck because a topic is "hard". They get stuck because they cannot tell *which kind* of question they are looking at, so they do not know which method to reach for. This project maps each topic into a small number of question types, sorted by method rather than by wording, and gives worked examples that build from easy to hard.
+Students rarely get stuck because a topic is "hard". They get stuck because they cannot tell *which kind* of question they are looking at, so they do not know which method to reach for. This workflow finds the question types behind any input and builds practice that teaches a student to recognise them.
 
-It is written for **maths tutors, teachers and parents** who want to see where a question sits, why a student is stuck on it, and what to practise next.
+![Four different inputs, each turned into the same kind of lesson](images/workflow-overview.png)
 
-![Teacher and student versions of the HCF & LCM handout](images/sample-handout.png)
+## What goes in, what comes out
 
-## What's inside
-
-| Folder | What it contains |
+| You give it | You get back |
 |---|---|
-| [`topics/`](topics/) | One page per topic: its question types, the key method for each, and worked examples |
-| [`examples/`](examples/) | Ready-to-print handouts, each with a teacher version (with solutions) and a student version (with working space) |
-| [`docs/teaching-method.md`](docs/teaching-method.md) | How topics are broken down and how questions are graded |
-| [`docs/question-format.md`](docs/question-format.md) | The structured format each question is stored in |
-| [`templates/`](templates/) | A template for adding a new topic |
+| A textbook or worksheet page (any language) | The topic and the **one core method** behind it |
+| A question a student got wrong | **3 to 5 question types**, grouped by method, from easy to hard |
+| An exam-style question | The original questions plus **new questions of the same type**, keeping the same trap |
+| Just a topic name and level | **Worked solutions** in one consistent style, every answer **verified by code** |
+| | A **teacher handout** (with solutions) and a **student handout** (with working space) |
 
-## Topics
+## How it works
 
-| Topic | Level | Status |
-|---|---|---|
-| [HCF & LCM](topics/hcf-lcm.md) | 11+ / GCSE | ✅ Available, with [handout](examples/hcf-lcm/) |
-| Averages | 11+ / GCSE | Planned |
-| Index laws | GCSE | Planned |
-| Number line & absolute value | 11+ (competition) | Planned |
-| Cryptarithms | 11+ (competition) | Planned |
+1. **Analyse** the input: name the topic and find the one core method that ties it together.
+2. **Split into question types by method**, not by wording, and order them so each type adds one new idea.
+3. **Generate practice** for each type: warm-up → bridge → the original question → extension. New questions change the numbers and context but keep the structure and the trap.
+4. **Verify** every answer with a short program that finds all solutions by brute force.
+5. **Output** a teacher version and a student version from the same data.
 
-## How each topic is built
+More detail: [how it works](docs/teaching-method.md) · [how questions are stored](docs/question-format.md)
 
-1. **Find the one core method** that ties the topic together.
-2. **Split the topic into 3 to 5 question types by method**, not by wording, so that each type needs one new idea.
-3. **Order the types as a gradient**: from "every step is forced", to "test cases and reject some", to "several answers survive, so count or maximise".
-4. **Within each type, build up**: warm-up → bridge → core question → extension. A student who can do the warm-ups should be able to do the core question.
-5. **Check every answer by code.** Each answer is confirmed by a short program that finds all solutions by brute force.
+## Examples
 
-More detail in [the teaching method](docs/teaching-method.md).
+Four inputs chosen to be as different as possible: different formats, languages, levels and topics.
 
-## Use it
+| Input | Level | Topic found | Question types | See it |
+|---|---|---|---|---|
+| A Chinese textbook page | 11+ (competition) | HCF & LCM | 4 types, 9 questions | [walkthrough](examples/hcf-lcm/analysis.md) · [teacher](examples/hcf-lcm/hcf-lcm-teacher.pdf) · [student](examples/hcf-lcm/hcf-lcm-student.pdf) |
+| A question the student got wrong | GCSE | Quadratic sequences | 3 types, 7 questions | [walkthrough](examples/quadratic-sequences/analysis.md) · [teacher](examples/quadratic-sequences/quadratic-sequences-teacher.pdf) · [student](examples/quadratic-sequences/quadratic-sequences-student.pdf) |
+| Just a topic name | Further Maths | Matrices | 3 types, 7 questions | [walkthrough](examples/matrices/analysis.md) · [teacher](examples/matrices/matrices-teacher.pdf) · [student](examples/matrices/matrices-student.pdf) |
+| An exam-style question | 11+ | Averages | 3 types, 7 questions | [walkthrough](examples/averages/analysis.md) · [teacher](examples/averages/averages-teacher.pdf) · [student](examples/averages/averages-student.pdf) |
 
-- **Tutors and teachers**: print the handouts in [`examples/`](examples/), or use a topic page to plan a lesson.
-- **Parents**: open a topic page, find the question type your child is stuck on, and read its key method.
-- **Contributors**: see [CONTRIBUTING.md](CONTRIBUTING.md). Suggestions for new topics are welcome as issues.
+Each walkthrough shows the input, the question types found, which questions are original and which are new, and how the answers were checked.
+
+## Use it yourself
+
+- **Print the handouts.** Every example has a teacher and a student PDF, free to use in lessons.
+- **Apply the method by hand.** Start from your own student's question and fill in the [lesson template](templates/topic-template.md). It walks you from the input to the question types to the practice questions.
+- **Send an input.** Open an issue with a question your student found hard (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## About
 
-Made by Zehan, a product manager and maths tutor in London. The structure comes from years of teaching GCSE and 11+ maths and building maths learning products.
+Made by Zehan, a product manager and maths tutor in London. The method comes from years of teaching 11+, GCSE and Further Maths and building maths learning products.
 
-All questions in this repository are original and their answers have been verified by code. No exam board past-paper questions are reproduced.
+The inputs in the examples were recreated for this repository: no real textbook pages or exam board questions are reproduced. All questions are original.
 
 ## Licence
 

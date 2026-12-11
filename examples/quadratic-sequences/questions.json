@@ -1,0 +1,234 @@
+{
+  "topic": "Quadratic Sequences",
+  "title": "QUADRATIC SEQUENCES",
+  "file_stem": "quadratic-sequences",
+  "sections": [
+    {
+      "subtype": "Find the nth term",
+      "questions": [
+        {
+          "difficulty": "warm-up",
+          "source": "new",
+          "question": "Find an expression for the nth term of the sequence 3, 6, 11, 18, 27, …",
+          "idea": "Half the second difference gives the n² coefficient; the rest is a linear sequence.",
+          "steps": [
+            "First differences: 3, 5, 7, 9. Second difference: ==2==.",
+            "Half of 2 is 1, so the sequence starts with ==n²==.",
+            {
+              "text": "Subtract n² from each term:",
+              "table": {
+                "header": [
+                  "n",
+                  "term",
+                  "n²",
+                  "term − n²"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "3",
+                    "1",
+                    "2"
+                  ],
+                  [
+                    "2",
+                    "6",
+                    "4",
+                    "2"
+                  ],
+                  [
+                    "3",
+                    "11",
+                    "9",
+                    "2"
+                  ]
+                ]
+              }
+            },
+            "What is left is always 2, so ==nth term = n² + 2=="
+          ],
+          "check": "n = 4: 16 + 2 = 18 ✓. n = 5: 25 + 2 = 27 ✓.",
+          "answer": "n² + 2"
+        },
+        {
+          "difficulty": "core",
+          "source": "original",
+          "question": "Find an expression for the nth term of the sequence 5, 12, 23, 38, 57, …",
+          "idea": "Same method. The n² coefficient is HALF the second difference, not the second difference itself.",
+          "steps": [
+            "First differences: 7, 11, 15, 19. Second difference: ==4==.",
+            "Half of 4 is 2, so the sequence starts with ==2n²==.",
+            {
+              "text": "Subtract 2n² from each term:",
+              "table": {
+                "header": [
+                  "n",
+                  "term",
+                  "2n²",
+                  "term − 2n²"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "5",
+                    "2",
+                    "3"
+                  ],
+                  [
+                    "2",
+                    "12",
+                    "8",
+                    "4"
+                  ],
+                  [
+                    "3",
+                    "23",
+                    "18",
+                    "5"
+                  ]
+                ]
+              }
+            },
+            "What is left is 3, 4, 5, …, which is ==n + 2==.",
+            "So ==nth term = 2n² + n + 2=="
+          ],
+          "check": "n = 4: 32 + 4 + 2 = 38 ✓. The answer 4n² + 1 gives 5, 17, … so it fails at n = 2 ✗.",
+          "answer": "2n² + n + 2"
+        },
+        {
+          "difficulty": "trap",
+          "source": "new",
+          "question": "Find an expression for the nth term of the sequence 2, 3, 2, −1, −6, …",
+          "idea": "Same method; the second difference is negative, so the n² coefficient is negative.",
+          "steps": [
+            "First differences: 1, −1, −3, −5. Second difference: ==−2==.",
+            "Half of −2 is −1, so the sequence starts with ==−n²==.",
+            {
+              "text": "Subtract −n² (add n²) to each term:",
+              "table": {
+                "header": [
+                  "n",
+                  "term",
+                  "−n²",
+                  "term − (−n²)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "2",
+                    "−1",
+                    "3"
+                  ],
+                  [
+                    "2",
+                    "3",
+                    "−4",
+                    "7"
+                  ],
+                  [
+                    "3",
+                    "2",
+                    "−9",
+                    "11"
+                  ]
+                ]
+              }
+            },
+            "What is left is 3, 7, 11, …, which is ==4n − 1==.",
+            "So ==nth term = −n² + 4n − 1=="
+          ],
+          "check": "n = 4: −16 + 16 − 1 = −1 ✓. n = 5: −25 + 20 − 1 = −6 ✓.",
+          "answer": "−n² + 4n − 1"
+        }
+      ]
+    },
+    {
+      "subtype": "Is a number in the sequence?",
+      "questions": [
+        {
+          "difficulty": "warm-up",
+          "source": "new",
+          "question": "The nth term of a sequence is n² + 2n. Is 120 a term of the sequence? Is 200?",
+          "idea": "Try values of n near the answer; a number is a term only if a whole-number n gives it exactly.",
+          "steps": [
+            "n² + 2n grows quickly, so start near √120 ≈ 11.",
+            {
+              "text": "Try values:",
+              "table": {
+                "header": [
+                  "n",
+                  "n² + 2n"
+                ],
+                "rows": [
+                  [
+                    "9",
+                    "99"
+                  ],
+                  [
+                    "10",
+                    "==120== ✓"
+                  ],
+                  [
+                    "13",
+                    "195"
+                  ],
+                  [
+                    "14",
+                    "224"
+                  ]
+                ]
+              }
+            },
+            "120 is the 10th term. 200 falls between the 13th term (195) and the 14th term (224), so ==200 is not a term=="
+          ],
+          "check": "10² + 2 × 10 = 120 ✓.",
+          "answer": "120 is the 10th term; 200 is not a term"
+        },
+        {
+          "difficulty": "bridge",
+          "source": "new",
+          "question": "The nth term of a sequence is 2n² + n + 2. Which term of the sequence is 212?",
+          "idea": "Same method: find the whole number n that gives 212.",
+          "steps": [
+            "Set 2n² + n + 2 = 212, so ==2n² + n = 210==.",
+            "Try n = 10: 200 + 10 = 210 ✓.",
+            "So 212 is ==the 10th term=="
+          ],
+          "check": "2 × 100 + 10 + 2 = 212 ✓.",
+          "answer": "The 10th term"
+        }
+      ]
+    },
+    {
+      "subtype": "Find the unknowns from given terms",
+      "questions": [
+        {
+          "difficulty": "core",
+          "source": "new",
+          "question": "The nth term of a sequence is an² + bn. The 2nd term is 10 and the 5th term is 55. Find a and b.",
+          "idea": "Substitute each term to get two equations, then solve them together.",
+          "steps": [
+            "n = 2: 4a + 2b = 10, so ==2a + b = 5==.",
+            "n = 5: 25a + 5b = 55, so ==5a + b = 11==.",
+            "Subtract: 3a = 6, so ==a = 2==. Then b = 5 − 4 = ==1=="
+          ],
+          "check": "2 × 4 + 2 = 10 ✓. 2 × 25 + 5 = 55 ✓.",
+          "answer": "a = 2, b = 1"
+        },
+        {
+          "difficulty": "extension",
+          "source": "new",
+          "question": "The nth term of a sequence is n² + bn + c. The 1st term is 6 and the 3rd term is 20. Find b and c.",
+          "idea": "Same method, with the n² part already known.",
+          "steps": [
+            "n = 1: 1 + b + c = 6, so ==b + c = 5==.",
+            "n = 3: 9 + 3b + c = 20, so ==3b + c = 11==.",
+            "Subtract: 2b = 6, so ==b = 3==. Then c = 5 − 3 = ==2=="
+          ],
+          "check": "1 + 3 + 2 = 6 ✓. 9 + 9 + 2 = 20 ✓.",
+          "answer": "b = 3, c = 2"
+        }
+      ]
+    }
+  ]
+}

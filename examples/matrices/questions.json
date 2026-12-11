@@ -1,0 +1,109 @@
+{
+  "topic": "Matrices",
+  "title": "MATRICES",
+  "file_stem": "matrices",
+  "sections": [
+    {
+      "subtype": "Multiply matrices",
+      "questions": [
+        {
+          "difficulty": "warm-up",
+          "source": "new",
+          "question": "Work out <span class=\"mat\" style=\"--c:2\"><span>2</span><span>1</span><span>3</span><span>4</span></span> <span class=\"mat\" style=\"--c:1\"><span>1</span><span>2</span></span>",
+          "idea": "Each entry is a row of the first matrix times the column of the second.",
+          "steps": [
+            "Top: row (2, 1) times column (1, 2): 2 × 1 + 1 × 2 = ==4==.",
+            "Bottom: row (3, 4) times column (1, 2): 3 × 1 + 4 × 2 = ==11==."
+          ],
+          "check": "Two rows in the first matrix give two entries in the answer ✓.",
+          "answer": "<span class=\"mat\" style=\"--c:1\"><span>4</span><span>11</span></span>"
+        },
+        {
+          "difficulty": "bridge",
+          "source": "new",
+          "question": "Work out <span class=\"mat\" style=\"--c:2\"><span>1</span><span>2</span><span>0</span><span>3</span></span> <span class=\"mat\" style=\"--c:2\"><span>4</span><span>−1</span><span>2</span><span>5</span></span>",
+          "idea": "Same method, once for each column of the second matrix.",
+          "steps": [
+            "Top left: 1 × 4 + 2 × 2 = ==8==. Top right: 1 × (−1) + 2 × 5 = ==9==.",
+            "Bottom left: 0 × 4 + 3 × 2 = ==6==. Bottom right: 0 × (−1) + 3 × 5 = ==15==."
+          ],
+          "check": "Order matters: row of the first, column of the second ✓.",
+          "answer": "<span class=\"mat\" style=\"--c:2\"><span>8</span><span>9</span><span>6</span><span>15</span></span>"
+        }
+      ]
+    },
+    {
+      "subtype": "Find unknowns in a matrix",
+      "questions": [
+        {
+          "difficulty": "core",
+          "source": "new",
+          "question": "<span class=\"mat\" style=\"--c:2\"><span>a</span><span>2</span><span>3</span><span>b</span></span> <span class=\"mat\" style=\"--c:1\"><span>1</span><span>4</span></span> = <span class=\"mat\" style=\"--c:1\"><span>11</span><span>7</span></span>. Find a and b.",
+          "idea": "Multiply out with letters, then match each entry.",
+          "steps": [
+            "Top: a × 1 + 2 × 4 = a + 8 = 11, so ==a = 3==.",
+            "Bottom: 3 × 1 + b × 4 = 3 + 4b = 7, so ==b = 1=="
+          ],
+          "check": "3 + 8 = 11 ✓. 3 + 4 = 7 ✓.",
+          "answer": "a = 3, b = 1"
+        },
+        {
+          "difficulty": "trap",
+          "source": "new",
+          "question": "M = <span class=\"mat\" style=\"--c:2\"><span>x</span><span>1</span><span>2</span><span>x</span></span> and M² = <span class=\"mat\" style=\"--c:2\"><span>11</span><span>6</span><span>12</span><span>11</span></span>. Find x.",
+          "idea": "Match every entry; one entry gives two values, another rules one out.",
+          "steps": [
+            "M² = <span class=\"mat\" style=\"--c:2\"><span>x² + 2</span><span>2x</span><span>4x</span><span>x² + 2</span></span>.",
+            "Top left: x² + 2 = 11, so x² = 9, ==x = 3 or −3==.",
+            "Top right: 2x = 6, so ==x = 3==. This rules out −3 ✗."
+          ],
+          "check": "x = 3: 9 + 2 = 11 ✓, 2 × 3 = 6 ✓, 4 × 3 = 12 ✓.",
+          "answer": "x = 3"
+        }
+      ]
+    },
+    {
+      "subtype": "Matrices and transformations",
+      "questions": [
+        {
+          "difficulty": "warm-up",
+          "source": "new",
+          "question": "Describe fully the single transformation represented by <span class=\"mat\" style=\"--c:2\"><span>−1</span><span>0</span><span>0</span><span>1</span></span>.",
+          "idea": "The columns of the matrix are where (1, 0) and (0, 1) end up.",
+          "steps": [
+            "First column: (1, 0) goes to ==(−1, 0)==.",
+            "Second column: (0, 1) stays at ==(0, 1)==.",
+            "x-coordinates change sign and y-coordinates stay the same, so it is ==a reflection in the y-axis=="
+          ],
+          "check": "(2, 5) goes to (−2, 5), its mirror image in the y-axis ✓.",
+          "answer": "Reflection in the y-axis"
+        },
+        {
+          "difficulty": "bridge",
+          "source": "new",
+          "question": "Find the matrix that represents a rotation of 90° clockwise about the origin.",
+          "idea": "Same idea in reverse: find where (1, 0) and (0, 1) go, and use them as the columns.",
+          "steps": [
+            "(1, 0) rotates 90° clockwise to ==(0, −1)==. This is the first column.",
+            "(0, 1) rotates 90° clockwise to ==(1, 0)==. This is the second column."
+          ],
+          "check": "<span class=\"mat\" style=\"--c:2\"><span>0</span><span>1</span><span>−1</span><span>0</span></span> <span class=\"mat\" style=\"--c:1\"><span>1</span><span>0</span></span> = <span class=\"mat\" style=\"--c:1\"><span>0</span><span>−1</span></span> ✓.",
+          "answer": "<span class=\"mat\" style=\"--c:2\"><span>0</span><span>1</span><span>−1</span><span>0</span></span>"
+        },
+        {
+          "difficulty": "trap",
+          "source": "new",
+          "question": "A = <span class=\"mat\" style=\"--c:2\"><span>1</span><span>0</span><span>0</span><span>−1</span></span> is a reflection in the x-axis. B = <span class=\"mat\" style=\"--c:2\"><span>0</span><span>−1</span><span>1</span><span>0</span></span> is a rotation of 90° anticlockwise about the origin. Find the single matrix for A followed by B, and describe the transformation.",
+          "idea": "\"A followed by B\" means BA: the first transformation goes on the right.",
+          "steps": [
+            "A followed by B is ==BA==, not AB.",
+            "BA = <span class=\"mat\" style=\"--c:2\"><span>0</span><span>−1</span><span>1</span><span>0</span></span> <span class=\"mat\" style=\"--c:2\"><span>1</span><span>0</span><span>0</span><span>−1</span></span> = ==<span class=\"mat\" style=\"--c:2\"><span>0</span><span>1</span><span>1</span><span>0</span></span>==.",
+            "(1, 0) goes to (0, 1) and (0, 1) goes to (1, 0): x and y swap, so it is ==a reflection in the line y = x=="
+          ],
+          "check": "AB would give a reflection in y = −x instead, so the order changes the answer ✗.",
+          "answer": "<span class=\"mat\" style=\"--c:2\"><span>0</span><span>1</span><span>1</span><span>0</span></span>, a reflection in the line y = x"
+        }
+      ]
+    }
+  ]
+}

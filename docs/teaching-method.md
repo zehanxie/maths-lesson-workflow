@@ -1,74 +1,74 @@
-# Teaching method
+# How it works
 
-This page explains how each topic in this project is broken down, and why.
+The same five steps run on every input, whatever its format, language, level or topic. This page explains each step and why it is there.
 
-## The idea: question type → method → general skill
+## Accepted inputs
 
-A topic like "HCF & LCM" is too big to practise as one thing. Inside it there are a few distinct **question types**, and each one is unlocked by **one key method**. Once a student can recognise the type, choosing the method is easy.
-
-Learning happens in three layers:
-
-| Layer | What the student needs | Example (HCF & LCM) |
-|---|---|---|
-| 1. Facts | Recall definitions and basic facts quickly | What "coprime" means; listing factor pairs |
-| 2. Procedures | Carry out a method reliably | Write the numbers as d × m and d × n |
-| 3. Strategy | Decide which method to use on an unfamiliar question | Spot that "sum + LCM" means "try each possible HCF" |
-
-Most worksheets practise layer 2. The question types in this project are designed to train layer 3: recognising which kind of question this is.
+| Input | What the workflow does with it |
+|---|---|
+| A textbook or worksheet page | Transcribes every question (translating into English if needed) and builds the lesson around the ones the student could not do |
+| A question a student got wrong | Uses the student's mistake to decide which step the practice must isolate |
+| An exam-style question | Treats it as the core question and builds the path up to it |
+| A topic name and level | Builds the question types from the syllabus for that level |
 
 ## Step 1: find the one core method
 
-Each topic page starts with the single idea that ties the topic together.
+Name the topic and find the single idea that ties the input together.
 
-> HCF & LCM: write the two numbers as d × m and d × n, where d is the HCF and m, n are coprime. Then LCM = d × m × n, sum = d(m + n) and difference = d(m − n).
+> HCF & LCM: write the two numbers as d × m and d × n, where d is the HCF and m, n are coprime.
+> Averages: work with totals, not means.
 
-If a set of questions does not share one method, the page says so honestly, and frames the lesson as "how to find a way in" instead of forcing one label.
+If the input mixes unrelated methods, the lesson says so honestly and is framed as "how to find a way in" instead of forcing one label.
 
 ## Step 2: split into question types by method
 
-Questions are grouped by **the method that solves them, not by how they are worded**. Two questions that look different but use the same key step belong to the same type.
+Questions are grouped by **the method that solves them, not by how they are worded**. Two questions that look different but share a key step are the same type. Each type gets a short action name, such as "Given the HCF and the sum". A lesson usually has 3 to 5 types.
 
-Each type gets a short action name, such as "Given the HCF and the sum". A topic usually has 3 to 5 types.
-
-## Step 3: order the types as a gradient
-
-The types should get harder in a clear way:
+The types are ordered as a gradient:
 
 1. **Forced**: every step follows directly.
 2. **Test and reject**: some cases have to be tried and crossed out.
 3. **Several survive**: more than one answer works, so the student has to count, compare or maximise.
 
-## Step 4: build up within each type
-
-Each type follows the same pattern:
+## Step 3: generate practice for each type
 
 | Stage | Purpose |
 |---|---|
 | Warm-up | Isolates the key step, with small numbers |
-| Bridge | Same structure, slightly larger or less obvious |
-| Core | The full exam-style question |
+| Bridge | Same structure, slightly less obvious |
+| Core | The original question from the input |
 | Extension (optional) | Adds one twist, such as an extra condition |
 
-A new question keeps the **structure and the trap** of the one it is modelled on (for example, a pair that is not coprime and has to be crossed out) and changes only the numbers and context.
+New questions change the numbers and context but keep **the structure and the trap** of the original (for example, a pair that is not coprime and must be crossed out, or a second solution that is easy to miss).
 
-The test: **a student who has done the warm-ups should be able to solve the core question.**
+The test: **a student who can do the warm-ups should be able to solve the original question.**
 
-## Step 5: write solutions in one consistent style
+Questions stay inside the student's toolkit for their level: an 11+ lesson uses listing cases and tables, not algebra the student has not met.
 
-Every solution has the same four parts:
+## Step 4: verify every answer by code
 
-- **Idea**: the key insight in one plain sentence.
-- **Steps**: 3 to 5 numbered steps, one move per step, with tables when cases need to be listed.
-- **Check**: substitute the answer back; if a case was crossed out, say why it fails.
-- **Answer**: the final answer only.
+For every question, a short program finds **all** solutions by brute force and compares them with the written answer. This catches missed second solutions, cases that should have been rejected, and new questions that accidentally have a different number of answers. No answer is published unverified.
 
-The language stays inside what a 12-year-old can follow: listing cases and tables rather than algebraic shortcuts the student has not met yet.
+## Step 5: output two versions
 
-## Step 6: verify every answer by code
+Every solution follows one style:
 
-Before a question is published, a short program finds **all** solutions by brute force and compares them with the written answer. This catches missed second solutions and cases that should have been rejected.
+- **Idea**: the key insight in one plain sentence
+- **Steps**: 3 to 5 numbered steps, one move per step, with tables when cases are listed
+- **Check**: substitute back; if a case was crossed out, say why it fails
+- **Answer**: the final answer only
 
-## Two versions of every handout
+From the same data the workflow produces:
 
-- **Teacher version**: question, full solution and answer.
-- **Student version**: question and blank working space only.
+- a **teacher handout**: questions, full solutions and answers
+- a **student handout**: questions and blank working space only
+
+## The learning idea behind it
+
+| Layer | What the student needs | Example |
+|---|---|---|
+| 1. Facts | Recall definitions quickly | What "coprime" means |
+| 2. Procedures | Carry out a method reliably | Write the numbers as d × m and d × n |
+| 3. Strategy | Decide which method fits an unfamiliar question | Spot that "sum + LCM" means "try each possible HCF" |
+
+Most worksheets practise layer 2. Grouping by question type trains layer 3: recognising what kind of question this is.

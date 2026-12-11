@@ -1,17 +1,25 @@
 # Contributing
 
-Thank you for helping. Suggestions from teachers, tutors and parents are especially welcome.
+Suggestions from teachers, tutors and parents are especially welcome.
 
-## Ways to help
+## Send an input
 
-- **Suggest a topic or question type**: open an issue saying which topic, the level, and an example of a question students find hard.
-- **Report a mistake**: open an issue with the topic page, the question, and what looks wrong.
-- **Add a topic**: copy [`templates/topic-template.md`](templates/topic-template.md) into `topics/`, fill it in, and open a pull request.
+Open an issue with:
 
-## Standards for new content
+- **The input**: a question your student found hard, a worksheet page, or a topic name
+- **The level**: 11+, GCSE or Further Maths
+- **Where the student got stuck**, if you know
 
-1. **Original questions only.** Do not copy exam board past papers, textbooks or paid resources.
-2. **Group by method, not wording.** Each question type should need one key step.
-3. **Order from easy to hard**, and within each type build up from warm-up to core question.
-4. **Plain UK exam English**, and methods a 12-year-old can follow unless the topic is for older students.
-5. **Verify every answer.** Say in your pull request how you checked it; a short brute-force program is best.
+Good inputs are added as new examples. Please only share questions you are allowed to share: your own questions, or a short description of the question instead of a copy of a paid resource or exam paper.
+
+## Report a mistake
+
+Open an issue with the example, the question, and what looks wrong.
+
+## Add your own example
+
+Fill in the [lesson template](templates/topic-template.md) and open a pull request. Please make sure:
+
+1. All questions are original.
+2. Question types are grouped by method, not wording, and ordered from easy to hard.
+3. Every answer has been checked; say in the pull request how you checked it.

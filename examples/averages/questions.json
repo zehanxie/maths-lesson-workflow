@@ -1,0 +1,113 @@
+{
+  "topic": "Averages",
+  "title": "AVERAGES PROBLEMS",
+  "file_stem": "averages",
+  "sections": [
+    {
+      "subtype": "A value is added or removed",
+      "questions": [
+        {
+          "difficulty": "warm-up",
+          "source": "new",
+          "question": "The mean of 4 numbers is 10. A fifth number is added and the mean becomes 12. What number was added?",
+          "idea": "Work with totals, not means: total = mean × how many.",
+          "steps": [
+            "Total before: 4 × 10 = ==40==.",
+            "Total after: 5 × 12 = ==60==.",
+            "The number added is 60 − 40 = ==20=="
+          ],
+          "check": "(40 + 20) ÷ 5 = 12 ✓.",
+          "answer": "20"
+        },
+        {
+          "difficulty": "core",
+          "source": "original",
+          "question": "The mean of 5 numbers is 12. One number is removed and the mean of the remaining 4 numbers is 11. What number was removed?",
+          "idea": "Same method: compare the totals.",
+          "steps": [
+            "Total before: 5 × 12 = ==60==.",
+            "Total after: 4 × 11 = ==44==.",
+            "The number removed is 60 − 44 = ==16=="
+          ],
+          "check": "(60 − 16) ÷ 4 = 11 ✓.",
+          "answer": "16"
+        },
+        {
+          "difficulty": "trap",
+          "source": "new",
+          "question": "The mean age of 6 children is 9. Their teacher joins the group and the mean age becomes 12. How old is the teacher?",
+          "idea": "Same method, but the group now has 7 people, not 6.",
+          "steps": [
+            "Total before: 6 × 9 = ==54==.",
+            "Total after: ==7== × 12 = ==84==.",
+            "The teacher is 84 − 54 = ==30=="
+          ],
+          "check": "(54 + 30) ÷ 7 = 12 ✓.",
+          "answer": "30 years old"
+        }
+      ]
+    },
+    {
+      "subtype": "Find the value needed for a target mean",
+      "questions": [
+        {
+          "difficulty": "core",
+          "source": "new",
+          "question": "Sam's scores in four tests are 72, 85, 64 and 79. What must he score in the fifth test to have a mean of 80?",
+          "idea": "Find the total he needs, then subtract what he already has.",
+          "steps": [
+            "Total needed: 5 × 80 = ==400==.",
+            "Total so far: 72 + 85 + 64 + 79 = ==300==.",
+            "He needs 400 − 300 = ==100=="
+          ],
+          "check": "(300 + 100) ÷ 5 = 80 ✓.",
+          "answer": "100"
+        },
+        {
+          "difficulty": "extension",
+          "source": "new",
+          "question": "The highest possible score in each test is 100. Can Sam reach a mean of 82 over the five tests?",
+          "idea": "Same method, then check whether the score needed is possible.",
+          "steps": [
+            "Total needed: 5 × 82 = ==410==.",
+            "He needs 410 − 300 = ==110== in the fifth test.",
+            "110 is more than 100 ✗, so ==he cannot reach a mean of 82=="
+          ],
+          "check": "Even with 100, his mean is 400 ÷ 5 = 80.",
+          "answer": "No: he would need 110, but the maximum is 100"
+        }
+      ]
+    },
+    {
+      "subtype": "Combine two groups",
+      "questions": [
+        {
+          "difficulty": "core",
+          "source": "new",
+          "question": "Class A has 20 pupils with a mean score of 60. Class B has 30 pupils with a mean score of 70. Find the mean score of all 50 pupils.",
+          "idea": "Add the totals, not the means.",
+          "steps": [
+            "Class A total: 20 × 60 = ==1200==. Class B total: 30 × 70 = ==2100==.",
+            "Total for all pupils: ==3300==.",
+            "Mean: 3300 ÷ 50 = ==66=="
+          ],
+          "check": "66 is closer to 70 because class B is bigger ✓. Averaging the means would wrongly give 65 ✗.",
+          "answer": "66"
+        },
+        {
+          "difficulty": "bridge",
+          "source": "new",
+          "question": "The mean score of the 10 boys in a class is 15. The mean score of the whole class of 25 pupils is 18. Find the mean score of the girls.",
+          "idea": "Same method in reverse: whole-class total minus the boys' total.",
+          "steps": [
+            "Whole class total: 25 × 18 = ==450==. Boys' total: 10 × 15 = ==150==.",
+            "Girls' total: 450 − 150 = ==300==, and there are 25 − 10 = ==15== girls.",
+            "Mean: 300 ÷ 15 = ==20=="
+          ],
+          "check": "(150 + 300) ÷ 25 = 18 ✓.",
+          "answer": "20"
+        }
+      ]
+    }
+  ]
+}

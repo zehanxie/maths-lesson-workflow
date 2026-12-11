@@ -14,21 +14,79 @@
           "steps": [
             "Write the numbers as 4 × m and 4 × n, where m and n are coprime.",
             "The LCM is 4 × m × n = 24, so ==m × n = 6==.",
-            {"text": "List the pairs:", "table": {"header": ["m", "n", "coprime?"], "rows": [["1", "6", "✓"], ["2", "3", "✓"]]}},
-            {"text": "Multiply back by 4:", "bullets": ["(1, 6) gives 4 and 24", "(2, 3) gives 8 and 12"]}
+            {
+              "text": "List the pairs:",
+              "table": {
+                "header": [
+                  "m",
+                  "n",
+                  "coprime?"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "6",
+                    "✓"
+                  ],
+                  [
+                    "2",
+                    "3",
+                    "✓"
+                  ]
+                ]
+              }
+            },
+            {
+              "text": "Multiply back by 4:",
+              "bullets": [
+                "(1, 6) gives 4 and 24",
+                "(2, 3) gives 8 and 12"
+              ]
+            }
           ],
           "check": "HCF of 8 and 12 is 4, LCM is 24 ✓.",
           "answer": "4 and 24, or 8 and 12"
         },
         {
           "difficulty": "bridge",
-          "source": "new",
+          "source": "original",
           "question": "Two numbers have HCF 6 and LCM 180. Find all possible pairs of numbers.",
           "idea": "Same method as the last question.",
           "steps": [
             "Write the numbers as 6 × m and 6 × n, with m and n coprime.",
             "6 × m × n = 180, so ==m × n = 30==.",
-            {"text": "List the pairs:", "table": {"header": ["m", "n", "coprime?"], "rows": [["1", "30", "✓"], ["2", "15", "✓"], ["3", "10", "✓"], ["5", "6", "✓"]]}},
+            {
+              "text": "List the pairs:",
+              "table": {
+                "header": [
+                  "m",
+                  "n",
+                  "coprime?"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "30",
+                    "✓"
+                  ],
+                  [
+                    "2",
+                    "15",
+                    "✓"
+                  ],
+                  [
+                    "3",
+                    "10",
+                    "✓"
+                  ],
+                  [
+                    "5",
+                    "6",
+                    "✓"
+                  ]
+                ]
+              }
+            },
             "Multiply back by 6: ==6 and 180, 12 and 90, 18 and 60, 30 and 36==."
           ],
           "check": "30 and 36: HCF 6 ✓, LCM 180 ✓.",
@@ -42,7 +100,33 @@
           "steps": [
             "Write the numbers as 5 × m and 5 × n, with m and n coprime.",
             "5 × m × n = 60, so ==m × n = 12==.",
-            {"text": "List the pairs:", "table": {"header": ["m", "n", "coprime?"], "rows": [["1", "12", "✓"], ["2", "6", "✗ (both even)"], ["3", "4", "✓"]]}},
+            {
+              "text": "List the pairs:",
+              "table": {
+                "header": [
+                  "m",
+                  "n",
+                  "coprime?"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "12",
+                    "✓"
+                  ],
+                  [
+                    "2",
+                    "6",
+                    "✗ (both even)"
+                  ],
+                  [
+                    "3",
+                    "4",
+                    "✓"
+                  ]
+                ]
+              }
+            },
             "Multiply back by 5: ==5 and 60, 15 and 20==."
           ],
           "check": "10 and 30 would have HCF 10, not 5, so (2, 6) fails ✗.",
@@ -61,7 +145,38 @@
           "steps": [
             "Write the numbers as 6 × m and 6 × n, with m and n coprime.",
             "6 × (m + n) = 48, so ==m + n = 8==.",
-            {"text": "List the pairs:", "table": {"header": ["m", "n", "coprime?"], "rows": [["1", "7", "✓"], ["2", "6", "✗"], ["3", "5", "✓"], ["4", "4", "✗"]]}},
+            {
+              "text": "List the pairs:",
+              "table": {
+                "header": [
+                  "m",
+                  "n",
+                  "coprime?"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "7",
+                    "✓"
+                  ],
+                  [
+                    "2",
+                    "6",
+                    "✗"
+                  ],
+                  [
+                    "3",
+                    "5",
+                    "✓"
+                  ],
+                  [
+                    "4",
+                    "4",
+                    "✗"
+                  ]
+                ]
+              }
+            },
             "Multiply back by 6: ==6 and 42, 18 and 30==."
           ],
           "check": "18 + 30 = 48 ✓. HCF of 18 and 30 is 6 ✓.",
@@ -74,7 +189,33 @@
           "idea": "Same method as the last question.",
           "steps": [
             "9 × (m + n) = 63, so ==m + n = 7==.",
-            {"text": "List the pairs:", "table": {"header": ["m", "n", "coprime?"], "rows": [["1", "6", "✓"], ["2", "5", "✓"], ["3", "4", "✓"]]}},
+            {
+              "text": "List the pairs:",
+              "table": {
+                "header": [
+                  "m",
+                  "n",
+                  "coprime?"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "6",
+                    "✓"
+                  ],
+                  [
+                    "2",
+                    "5",
+                    "✓"
+                  ],
+                  [
+                    "3",
+                    "4",
+                    "✓"
+                  ]
+                ]
+              }
+            },
             "Multiply back by 9: ==9 and 54, 18 and 45, 27 and 36==."
           ],
           "check": "27 + 36 = 63 ✓. HCF of 27 and 36 is 9 ✓.",
@@ -101,12 +242,60 @@
         },
         {
           "difficulty": "trap",
-          "source": "new",
+          "source": "original",
           "question": "The difference between two numbers is 12 and their LCM is 72. Find the two numbers.",
           "idea": "Try each possible HCF; one case looks right but is not coprime.",
           "steps": [
             "The HCF divides 12 and 72, so ==HCF = 1, 2, 3, 4, 6 or 12==.",
-            {"text": "For each HCF, find m − n and m × n, then look for a pair:", "table": {"header": ["HCF", "m − n", "m × n", "pair?"], "rows": [["1", "12", "72", "✗"], ["2", "6", "36", "✗"], ["3", "4", "24", "✗"], ["4", "3", "18", "6 and 3, not coprime ✗"], ["6", "2", "12", "✗"], ["12", "1", "6", "3 and 2 ✓"]]}},
+            {
+              "text": "For each HCF, find m − n and m × n, then look for a pair:",
+              "table": {
+                "header": [
+                  "HCF",
+                  "m − n",
+                  "m × n",
+                  "pair?"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "12",
+                    "72",
+                    "✗"
+                  ],
+                  [
+                    "2",
+                    "6",
+                    "36",
+                    "✗"
+                  ],
+                  [
+                    "3",
+                    "4",
+                    "24",
+                    "✗"
+                  ],
+                  [
+                    "4",
+                    "3",
+                    "18",
+                    "6 and 3, not coprime ✗"
+                  ],
+                  [
+                    "6",
+                    "2",
+                    "12",
+                    "✗"
+                  ],
+                  [
+                    "12",
+                    "1",
+                    "6",
+                    "3 and 2 ✓"
+                  ]
+                ]
+              }
+            },
             "So ==HCF = 12, m = 3, n = 2==.",
             "Multiply back by 12: ==36 and 24==."
           ],
@@ -120,7 +309,7 @@
       "questions": [
         {
           "difficulty": "core",
-          "source": "new",
+          "source": "original",
           "question": "Three different positive whole numbers add up to 60. What is the largest possible HCF of the three numbers?",
           "idea": "Write the numbers as d × a, d × b, d × c; make a + b + c as small as possible.",
           "steps": [
