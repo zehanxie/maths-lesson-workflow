@@ -6,7 +6,7 @@ Everything used to make the examples in this repository is here: the instruction
 
 You need a Claude account with **code execution and file creation** turned on (in Settings → Capabilities).
 
-1. Download **`maths-handout-maker.zip`** from the [latest release](../../../releases/latest). Do not unzip it.
+1. Download **`maths-handout-maker.zip`** from the [latest release](https://github.com/zehanxie/maths-lesson-workflow/releases/latest). Do not unzip it.
 2. In Claude, go to **Customize → Skills** and upload the ZIP.
 3. Make sure the skill is switched on.
 4. Start a new chat, give it your input and ask for a handout, for example:
@@ -47,4 +47,4 @@ Use this if you work with another AI assistant.
 
 - **The skill doesn't seem to load in Claude**: check that code execution is on, the skill is switched on, and that you uploaded the ZIP without unzipping it.
 - **"Playwright is not installed"**: run the two commands in Option 3, step 1.
-- **A wrong answer or a confusing question**: please [open an issue](../../../issues) with the input and the output.
+- **A wrong answer or a confusing question**: please [open an issue](https://github.com/zehanxie/maths-lesson-workflow/issues) with the input and the output.
